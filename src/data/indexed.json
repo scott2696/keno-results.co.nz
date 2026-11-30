@@ -1,6 +1,6 @@
 {
   "_note": "URLs already sent to RalfyIndex. A URL is recorded only once the API has accepted it, so a failed run simply retries next time.",
-  "updated": "2026-11-30T02:44:48",
+  "updated": "2026-11-30T08:28:52",
   "submitted": {
     "https://keno-results.co.nz/": "2026-09-10",
     "https://keno-results.co.nz/check/": "2026-09-10",
@@ -675,6 +675,7 @@
     "https://keno-results.co.nz/results/2026-11-29/28051/": "2026-11-29",
     "https://keno-results.co.nz/results/2026-11-30/28054/": "2026-11-30",
     "https://keno-results.co.nz/results/2026-11-30/28053/": "2026-11-30",
-    "https://keno-results.co.nz/results/2026-11-30/28052/": "2026-11-30"
+    "https://keno-results.co.nz/results/2026-11-30/28052/": "2026-11-30",
+    "https://keno-results.co.nz/results/2026-11-30/28055/": "2026-11-30"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "drawNumber": 6240,
-  "drawnAt": "2026-11-29T18:02:00+13:00",
+  "drawNumber": 6241,
+  "drawnAt": "2026-11-30T18:02:00+13:00",
   "numbers": [
-    "969185"
+    "350114"
   ],
   "singleNumber": true,
   "extras": [],
@@ -10,5 +10,5 @@
   "gameLabel": "Bullseye",
   "source": "Lotto NZ (MyLotto)",
   "sourceUrl": "https://mylotto.co.nz/results/bullseye",
-  "retrievedAt": "2026-11-30T16:31:28+13:00"
+  "retrievedAt": "2026-11-30T21:28:48+13:00"
 }
